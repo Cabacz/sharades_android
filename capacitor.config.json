@@ -1,0 +1,11 @@
+{
+  "appId": "cz.sharades.partychallenge",
+  "appName": "Sharades Party Challenge",
+  "webDir": "dist-web",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#07142f"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "sharades-party-challenge",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sharades Party Challenge Android wrapper and PWA",
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "build:web": "node scripts/build-web.mjs",
+    "android:prepare": "npm run build:web && cap add android && cap sync android",
+    "android:apk": "npm run android:prepare && cd android && ./gradlew assembleDebug"
+  },
+  "dependencies": {
+    "@capacitor/android": "8.6.3",
+    "@capacitor/core": "8.6.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "8.6.3"
+  }
+}

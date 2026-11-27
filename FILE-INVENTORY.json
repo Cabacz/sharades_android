@@ -1,88 +1,18 @@
 [
   {
+    "path": "README-CZ.md",
+    "bytes": 3261,
+    "sha256": "06f26abfb90339b9c9e6a7f88e650e383055073313dd0c1b46259af2a608d3ab"
+  },
+  {
     "path": ".nojekyll",
     "bytes": 0,
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
-    "path": "README-CZ.md",
-    "bytes": 2113,
-    "sha256": "4ad983157af3cf17ff021037f667d2b5ab5c40846ae675e1eb0419531d9e5e54"
-  },
-  {
-    "path": "README.md",
-    "bytes": 138,
-    "sha256": "7ca739aeffff8bedfdeeac9a61d4012be3667252c9076b4c13eb3e5925aed1f0"
-  },
-  {
-    "path": "TESTOVACI_CHECKLIST_CZ.md",
-    "bytes": 701,
-    "sha256": "52e25c15ca6d9998fa6ec098460de0d192ebb2abbb648f000121799b1ce21a4f"
-  },
-  {
-    "path": "assets/avatar-cat.svg",
-    "bytes": 851,
-    "sha256": "fa7d21185b42fc5ddef4d89e9b6baef13ea92267f5e5176aa3dd9baf5c747194"
-  },
-  {
-    "path": "assets/avatar-child.svg",
-    "bytes": 915,
-    "sha256": "ddb1a7451cfdf04af2017234d0033a040d26b6ade1514a6fddf18c3819b77ac5"
-  },
-  {
-    "path": "assets/avatar-man.svg",
-    "bytes": 1065,
-    "sha256": "0e826d1bd99faf54bd454417a450e58b05a9e8e74a7f76b97c9a8a9e45a800b3"
-  },
-  {
-    "path": "assets/avatar-robot.svg",
-    "bytes": 749,
-    "sha256": "58814d3fdc7b9c02021bf1cf10eea98c8034c7d414a216d06852f9473c7d92f3"
-  },
-  {
-    "path": "assets/avatar-woman.svg",
-    "bytes": 996,
-    "sha256": "e263a3a3fd20868b079472924dc754eb47220456e6faa54a36c11e56b1bbbc78"
-  },
-  {
-    "path": "assets/character-reference-1.jpg",
-    "bytes": 271062,
-    "sha256": "ba337de175848cd6fe7edd88e0d085ca8cec1061efb7f3f82660dd464a94fd39"
-  },
-  {
-    "path": "assets/character-reference-2.jpg",
-    "bytes": 361345,
-    "sha256": "7d2491a2f36f189d1a0f06f9207861b5265ac9e7feab46d62976398615622a1a"
-  },
-  {
-    "path": "assets/design-reference-ui.png",
-    "bytes": 2329431,
-    "sha256": "219b5209076b648fd2c7d5a3919586efad14d300c9a71fd93af8b3c7c472ffb0"
-  },
-  {
-    "path": "assets/logo.svg",
-    "bytes": 949,
-    "sha256": "ffb8e0a6a24c9948ad6ff7e62446193dc4aeae50de2a27e1676b542a11f3d337"
-  },
-  {
-    "path": "css/style.css",
-    "bytes": 9265,
-    "sha256": "75081d92f5d205a9de245d98b64415d2ebe653e7cc24240744d7fb14e7472f93"
-  },
-  {
-    "path": "index.html",
-    "bytes": 1481,
-    "sha256": "8966b02bfe2c08aebdb3df17779eb926353ec137385cb466c4dd88230abf5ad9"
-  },
-  {
-    "path": "js/app.js",
-    "bytes": 22279,
-    "sha256": "00218a7d7ab4ab4ab1a9cada26adfee6e01f703b6b6db9ab4142ddab7de734da"
-  },
-  {
-    "path": "js/words.js",
-    "bytes": 3142,
-    "sha256": "450dad44b14dc6fd04b346d98bd8c84fe66b7e718a34d0073cf173ae1aa8c755"
+    "path": "landing.css",
+    "bytes": 6902,
+    "sha256": "5dfe24e7b38bfd7cab097e9cb8ebc717d1594bfdf483e8cec17999c1b999ae4b"
   },
   {
     "path": "manifest.webmanifest",
@@ -90,8 +20,458 @@
     "sha256": "ff53916dce70a86d1167e594a5f3cbc058ab72813a9bdc19518289e13db22571"
   },
   {
+    "path": "Assets",
+    "bytes": 1,
+    "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+  },
+  {
+    "path": "manifest.json",
+    "bytes": 437,
+    "sha256": "544b36c62b1cf192b6d4f9e0bef8a51a2b8708eed28d2d14996c5f241fa210c0"
+  },
+  {
+    "path": "icon.svg",
+    "bytes": 537,
+    "sha256": "78103d74c32d4702b19a42c1d0f854b9031b2212a2a2229f7440c1d2dceaebbd"
+  },
+  {
     "path": "service-worker.js",
-    "bytes": 967,
-    "sha256": "4f998ca15438965644a5f80369e53ed9820244adf5a3a88eb641ba590ed42b84"
+    "bytes": 1518,
+    "sha256": "c419fe393b2c910925d5d45d3bb97d545eda82b119029a7e1868b9e05e2aa685"
+  },
+  {
+    "path": "capacitor.config.json",
+    "bytes": 210,
+    "sha256": "c1557288faad2a643917ccf758e97041d22cc2c66fc63e3ff7ddf9a45f76a2fd"
+  },
+  {
+    "path": "TESTOVACI_CHECKLIST_CZ.md",
+    "bytes": 1252,
+    "sha256": "cc6ca3a5f566a6ddd72aabc2f46f0013536bf8d69cbbbc54edb7da0adde8b48d"
+  },
+  {
+    "path": "package.json",
+    "bytes": 581,
+    "sha256": "37f20c65b86520b8996b40b07cd3f5eafb8fd64fedff62cc8d618aa25d46ca94"
+  },
+  {
+    "path": "styles.css",
+    "bytes": 21226,
+    "sha256": "41666cbcfb3ce45a39ee9603acb001979483fcdefc27462ee3839ce0df2e1833"
+  },
+  {
+    "path": ".gitignore",
+    "bytes": 53,
+    "sha256": "326c5a90a884541e1c18fee18c88a9a7bd99a0c0a60bf7998b78dd8168e47e2d"
+  },
+  {
+    "path": "README.md",
+    "bytes": 138,
+    "sha256": "7ca739aeffff8bedfdeeac9a61d4012be3667252c9076b4c13eb3e5925aed1f0"
+  },
+  {
+    "path": "app.js",
+    "bytes": 15476,
+    "sha256": "43dac4675c7d3fcf819bb07aea5e2983d77241585bb54a4bee53f3c0f5a63eb3"
+  },
+  {
+    "path": "index.html",
+    "bytes": 1804,
+    "sha256": "a6f104847a4a304b1fa261e8987a73a3de845b85f8c334005759191f705a5309"
+  },
+  {
+    "path": "package-lock.json",
+    "bytes": 42764,
+    "sha256": "d9bd7af91e2341c1c591b85eecf9974675d7f3299f04b6c00b3423c4bfe538c4"
+  },
+  {
+    "path": "Reference/sharades-character-ui-storyboard.png",
+    "bytes": 2714529,
+    "sha256": "d1558be78182df8728d7e8b09cf7cdd778fe2b7fe1170e2b7b31f44f02caa779"
+  },
+  {
+    "path": "Reference/sharades-bilingual-ui-kit-board.png",
+    "bytes": 3072297,
+    "sha256": "0b977ae716c42bcaffff62cb18bfeaac97d143aae321bba6ca432231c45a2fea"
+  },
+  {
+    "path": "Reference/.gitkeep",
+    "bytes": 1,
+    "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+  },
+  {
+    "path": "Menu/Git",
+    "bytes": 1,
+    "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+  },
+  {
+    "path": "Menu/manifest.json",
+    "bytes": 442,
+    "sha256": "badf6b130d63afecd49cc44ddb2c582347ddeb43d7ffa7822efc302dab999ffd"
+  },
+  {
+    "path": "Menu/icon.svg",
+    "bytes": 575,
+    "sha256": "ca8a10dc9d47faf0d1239eb59d163a4fea51b865baf8a7ef6722a5593558403c"
+  },
+  {
+    "path": "Menu/service-worker.js",
+    "bytes": 767,
+    "sha256": "a8cfd1c108c3d0e389f85b430785350b51a9c783e932c284aaa10edcbed6a16e"
+  },
+  {
+    "path": "Menu/styles.css",
+    "bytes": 17708,
+    "sha256": "6e78dbbc8fc40ea484cf6bcb4910064af6b3b95892efa3059de6e1cbc11b21a8"
+  },
+  {
+    "path": "Menu/README.md",
+    "bytes": 1976,
+    "sha256": "2f31f620dda04ec5c80747d14b23a3a0a728bfed5c64877c61c640be40d6f8d6"
+  },
+  {
+    "path": "Menu/app.js",
+    "bytes": 22479,
+    "sha256": "ff10e7265d9311281d639a53961cdd0a00e902fdcbaafef3da8726e7ac0e72a6"
+  },
+  {
+    "path": "Menu/index.html",
+    "bytes": 14634,
+    "sha256": "b11e80cfe2e7531081316f13c5d8e2c594a4d8bfa9b4cf31145bc10a68341718"
+  },
+  {
+    "path": "data/words_cs.json",
+    "bytes": 2729,
+    "sha256": "2287e20f35185b4bdf41bfb8c59ed7e9e19a40c35524da9a73b2ecee21d71432"
+  },
+  {
+    "path": "data/words_en.json",
+    "bytes": 2678,
+    "sha256": "36d63e35ae5dda18175dd4e6e7e71aff8ce6f1b1edca25fca19c4f87749d4412"
+  },
+  {
+    "path": "References/neon-menu-style-reference.png",
+    "bytes": 1852985,
+    "sha256": "0228b0ca39cdf62060bb92da3f47244f433959c00fe7a792b8fbdcaf5bcd0301"
+  },
+  {
+    "path": "References/character-style-reference.png",
+    "bytes": 1873564,
+    "sha256": "24a53581f8d1923f0c24f9cc39297ac2205755dbcea66befe47fcff23edb16e5"
+  },
+  {
+    "path": "References/previous-menu-screenshot.jpg",
+    "bytes": 171780,
+    "sha256": "45042d6df00d0e18a740a4122b3c00321fbc38b62c8c6a263cc64dbfe0526ba4"
+  },
+  {
+    "path": "References/mobile-game-art-reference.png",
+    "bytes": 1964418,
+    "sha256": "2b81bc839d2cd44464d6ab0f9167399cd592b8876979ac59cf3a134cbc0ef295"
+  },
+  {
+    "path": "References/previous-landing-screenshot.jpg",
+    "bytes": 152684,
+    "sha256": "6e8115c87db6a96842eb0d756582ff3464ae558916500b9f7c72bba28041662f"
+  },
+  {
+    "path": "References/cartoon-game-art-reference.png",
+    "bytes": 1918049,
+    "sha256": "9e26314290026ed2f33c2f68158764c0c05666889221f08820cafb73f334789d"
+  },
+  {
+    "path": "References/Got",
+    "bytes": 1,
+    "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+  },
+  {
+    "path": "scripts/validate.mjs",
+    "bytes": 5086,
+    "sha256": "93272294a0d031c844509783d658d2d505599595e8c78ab84f09150302d7d28f"
+  },
+  {
+    "path": "scripts/browser-smoke.mjs",
+    "bytes": 6438,
+    "sha256": "552ccd3a404a774f110f0bdb7a73a98596a0e133d6b5ef271eaedd857fd9429a"
+  },
+  {
+    "path": "scripts/build-web.mjs",
+    "bytes": 746,
+    "sha256": "643f3de524104dde5dd78710062b7df8f3bf05b1b8ac6f2e22e24f36fe725379"
+  },
+  {
+    "path": ".github/workflows/pages.yml",
+    "bytes": 697,
+    "sha256": "71c08753ff5e8882b42c264f12c889250771d42c641b5baa48eff9cb1606641b"
+  },
+  {
+    "path": ".github/workflows/validate.yml",
+    "bytes": 1147,
+    "sha256": "8b3d3357f2af15dc100b3d788487b5f167fb1c0bde0d35abc57fb3828c971abb"
+  },
+  {
+    "path": ".github/workflows/android-apk.yml",
+    "bytes": 1985,
+    "sha256": "27b9368a80824c735bc3c6ce2188af240731d7145a56e2871c56d4d548e9fa7b"
+  },
+  {
+    "path": "css/style.css",
+    "bytes": 42799,
+    "sha256": "08769b3b71b2d9e1a0dd3abf2991494362c2be4f9fce987223817b6ac8654f4a"
+  },
+  {
+    "path": "css/git",
+    "bytes": 1,
+    "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+  },
+  {
+    "path": "assets/tutorial-4.webp",
+    "bytes": 33440,
+    "sha256": "9aca9af1b594fbc05c57fd586c7e26513d8301cf2c3b61d025dd80529472ebdb"
+  },
+  {
+    "path": "assets/tutorial-2.webp",
+    "bytes": 24992,
+    "sha256": "ad525264304b8781cd5c836014a015711263fc9e69456cfeaf9473786c3af38b"
+  },
+  {
+    "path": "assets/avatar-child.svg",
+    "bytes": 2362,
+    "sha256": "d5fa87c2779e7bc972df3a32f1e90ce5317d7bcc05609f276b03ab7f06dd5ad0"
+  },
+  {
+    "path": "assets/avatar-robot.svg",
+    "bytes": 749,
+    "sha256": "58814d3fdc7b9c02021bf1cf10eea98c8034c7d414a216d06852f9473c7d92f3"
+  },
+  {
+    "path": "assets/design-reference-ui.png",
+    "bytes": 2329431,
+    "sha256": "219b5209076b648fd2c7d5a3919586efad14d300c9a71fd93af8b3c7c472ffb0"
+  },
+  {
+    "path": "assets/character-reference-2.jpg",
+    "bytes": 361345,
+    "sha256": "7d2491a2f36f189d1a0f06f9207861b5265ac9e7feab46d62976398615622a1a"
+  },
+  {
+    "path": "assets/.gitkeep",
+    "bytes": 118,
+    "sha256": "7d5935ef8047c030716e60d51e5aeaef4700049e1d91e63367fe495703aa9924"
+  },
+  {
+    "path": "assets/characters.png",
+    "bytes": 830445,
+    "sha256": "97d51cee5ee4c427809ecf8efb1e233159729aeaec984c7b1a6c31d77c974169"
+  },
+  {
+    "path": "assets/character-reference-1.jpg",
+    "bytes": 271062,
+    "sha256": "ba337de175848cd6fe7edd88e0d085ca8cec1061efb7f3f82660dd464a94fd39"
+  },
+  {
+    "path": "assets/tutorial-1.webp",
+    "bytes": 23242,
+    "sha256": "c0ef620d084df0e526035a8809724c4939f802efdd0830591c83958873824fa5"
+  },
+  {
+    "path": "assets/tutorial-5.webp",
+    "bytes": 32044,
+    "sha256": "d6db237f84557d7c4212d119f9861ba99e71bd23110596d7ade55fba9f4adf2e"
+  },
+  {
+    "path": "assets/avatar-cat.svg",
+    "bytes": 851,
+    "sha256": "fa7d21185b42fc5ddef4d89e9b6baef13ea92267f5e5176aa3dd9baf5c747194"
+  },
+  {
+    "path": "assets/logo.svg",
+    "bytes": 949,
+    "sha256": "ffb8e0a6a24c9948ad6ff7e62446193dc4aeae50de2a27e1676b542a11f3d337"
+  },
+  {
+    "path": "assets/tutorial-3.webp",
+    "bytes": 32442,
+    "sha256": "3936b43c3a22a5bddf8527a05da8bbdd3db37d4308a0a22fec40198f68f0f40f"
+  },
+  {
+    "path": "assets/avatar-man.svg",
+    "bytes": 2590,
+    "sha256": "a23552354ddd7b4118576497049248074aa42157171ec6378acc5e7fbd284aee"
+  },
+  {
+    "path": "assets/avatar-woman.svg",
+    "bytes": 2437,
+    "sha256": "09cd6e56c91da5d4eb34fd2b1c5d4da6519d8799f0987776fac9e6887abe919e"
+  },
+  {
+    "path": "assets/Reference/Git",
+    "bytes": 1,
+    "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+  },
+  {
+    "path": "assets/Images/title-screen-cz.png",
+    "bytes": 2309054,
+    "sha256": "f09cf537f02d1989ff0b0a428497c3b6ac3210e3b5701a3806a54797851a7a7e"
+  },
+  {
+    "path": "assets/Images/Git",
+    "bytes": 1,
+    "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+  },
+  {
+    "path": "assets/icons/category-places.svg",
+    "bytes": 1006,
+    "sha256": "91d6e8fa6732127e0c669911accbbb43ede276c8fa2f8688807fc11b52b13ad3"
+  },
+  {
+    "path": "assets/icons/category-food.svg",
+    "bytes": 1053,
+    "sha256": "4d535324c124b3f6106f6a7616d9ae77295a526519d2d51da1884edbbc2895f1"
+  },
+  {
+    "path": "assets/icons/category-misc.svg",
+    "bytes": 926,
+    "sha256": "87160e5c78dc37c071a0eae27e8c52f5b13ccc735c27faad21ba54fb16a31013"
+  },
+  {
+    "path": "assets/icons/category-sport.svg",
+    "bytes": 1048,
+    "sha256": "25d1710e2f78ce4f97a2020481fa3acd41833eb22a38d767dbf8534c4523ddba"
+  },
+  {
+    "path": "assets/icons/category-music.svg",
+    "bytes": 928,
+    "sha256": "b1e8ad0664fa8c15094ea7663af7885481d5335c7a5f05d3f743518bd0871126"
+  },
+  {
+    "path": "assets/icons/category-movies.svg",
+    "bytes": 1049,
+    "sha256": "e748a7d4f2447d20869ee770496f392abbfbc40e3743f448e2ac8ed27e6f35cf"
+  },
+  {
+    "path": "assets/icons/category-nature.svg",
+    "bytes": 1019,
+    "sha256": "278498f684660963d6e5dc630651ecb885ee313d0bd610869c9c633c349174d4"
+  },
+  {
+    "path": "assets/icons/category-actions.svg",
+    "bytes": 999,
+    "sha256": "3ae6b846a82d2cc1ff9dfd9437593d7ff8cff1eabd42c36407e5273a4ea62e8a"
+  },
+  {
+    "path": "assets/icons/category-objects.svg",
+    "bytes": 1007,
+    "sha256": "84d432eb19ecc0452269ebba850e1c97c54ad123cd80c6031b145432200bb695"
+  },
+  {
+    "path": "assets/icons/category-animals.svg",
+    "bytes": 1078,
+    "sha256": "e253a814ca7169513632ae66388536adf564b69f44c109d79e2abca09118fc84"
+  },
+  {
+    "path": "assets/icons/category-jobs.svg",
+    "bytes": 998,
+    "sha256": "cb13b0a140be98dd0f4aeea31ee68cf2e666e5168d0d8e9bd61498195e3956ec"
+  },
+  {
+    "path": "assets/backgrounds/game-scene-clean.webp",
+    "bytes": 232548,
+    "sha256": "38b10225caf81abb0155f5c50c952abce90d74a18368cb9331d0ed0c2ebb833b"
+  },
+  {
+    "path": "assets/backgrounds/game-scene.webp",
+    "bytes": 88778,
+    "sha256": "0c080393f04de2df1573bd06de03b364813b2d9714427b8e16a23c3e5625859e"
+  },
+  {
+    "path": "assets/backgrounds/neon-grid.svg",
+    "bytes": 707,
+    "sha256": "4f4364e76473652ec65c4aa215ce238fa0da2b93e287dbc8f13ac926949c6a9b"
+  },
+  {
+    "path": "assets/References /Got",
+    "bytes": 1,
+    "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+  },
+  {
+    "path": "assets/References/neon-menu-style-reference.png",
+    "bytes": 1852985,
+    "sha256": "0228b0ca39cdf62060bb92da3f47244f433959c00fe7a792b8fbdcaf5bcd0301"
+  },
+  {
+    "path": "assets/References/character-style-reference.png",
+    "bytes": 1873564,
+    "sha256": "24a53581f8d1923f0c24f9cc39297ac2205755dbcea66befe47fcff23edb16e5"
+  },
+  {
+    "path": "assets/References/mobile-game-art-reference.png",
+    "bytes": 1964418,
+    "sha256": "2b81bc839d2cd44464d6ab0f9167399cd592b8876979ac59cf3a134cbc0ef295"
+  },
+  {
+    "path": "assets/References/previous-landing-screenshot.jpg",
+    "bytes": 152684,
+    "sha256": "6e8115c87db6a96842eb0d756582ff3464ae558916500b9f7c72bba28041662f"
+  },
+  {
+    "path": "assets/References/cartoon-game-art-reference.png",
+    "bytes": 1918049,
+    "sha256": "9e26314290026ed2f33c2f68158764c0c05666889221f08820cafb73f334789d"
+  },
+  {
+    "path": "assets/characters/family-hero.webp",
+    "bytes": 264838,
+    "sha256": "deaa45b4edcd1666f7384f9807957ed74c581099b328352834d824b2c628d20a"
+  },
+  {
+    "path": "assets/characters/avatar-sprite-sheet.webp",
+    "bytes": 361456,
+    "sha256": "a914191c23e2a7bc5a4c47e7d5cc9eca91b979164499074eba4c3981a666df58"
+  },
+  {
+    "path": "assets/Characters/sharades-character-ui-storyboard.png",
+    "bytes": 2714529,
+    "sha256": "d1558be78182df8728d7e8b09cf7cdd778fe2b7fe1170e2b7b31f44f02caa779"
+  },
+  {
+    "path": "assets/Characters/sharades-bilingual-ui-kit-board.png",
+    "bytes": 3072297,
+    "sha256": "0b977ae716c42bcaffff62cb18bfeaac97d143aae321bba6ca432231c45a2fea"
+  },
+  {
+    "path": "assets/Characters/.gitkeep",
+    "bytes": 1,
+    "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+  },
+  {
+    "path": "assets/Characters/character-spritesheet-reference.png",
+    "bytes": 636570,
+    "sha256": "dc061a6a92534113fe5b333ca7643cd8338fdf0fa7feaff4525a4972e3a48043"
+  },
+  {
+    "path": "js/g",
+    "bytes": 1,
+    "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+  },
+  {
+    "path": "js/words.js",
+    "bytes": 3703,
+    "sha256": "7dbd5da0df75f1f06d347ca8e4aa18c30eaf7b40a8813f51c864949d632cf6c3"
+  },
+  {
+    "path": "js/app.js",
+    "bytes": 39804,
+    "sha256": "58b87e72f449ad2947f86640b1b6df1f3470312043048e787f9ead538a5c9555"
+  },
+  {
+    "path": "js/card-art.js",
+    "bytes": 3039,
+    "sha256": "8a7dde771eb3693e5b0cae97b5162a75a5148323a77d565a2f53dfdf8ef31c2d"
+  },
+  {
+    "path": "js/generator.js",
+    "bytes": 1549,
+    "sha256": "b44dcbf7d12da70b95f525b115f509d30c2bf79b950b59884a5ddc3a3d86216a"
   }
 ]
